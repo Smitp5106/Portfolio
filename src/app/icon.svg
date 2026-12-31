@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#121114"/>
+  <rect x="0" y="52" width="64" height="12" fill="#FF561B"/>
+  <circle cx="52" cy="12" r="6" fill="#B7F34D"/>
+  <text x="50%" y="42%" dominant-baseline="middle" text-anchor="middle" fill="#F3EEE4" font-family="Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-1">SP</text>
+</svg>

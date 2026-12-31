@@ -1,0 +1,224 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-bricolage), var(--font-space-grotesk), system-ui, sans-serif;
+  --font-heading: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-line: var(--border-subtle);
+  --color-line-strong: var(--border-strong);
+  --color-ink: var(--text-primary);
+  --color-ink-secondary: var(--text-secondary);
+  --color-ink-muted: var(--text-muted);
+  --color-accent: var(--brand-orange);
+  --color-accent-hover: var(--brand-orange-hover);
+  --color-accent-soft: var(--brand-orange-soft);
+  --color-accent-ink: var(--brand-orange-ink);
+  --color-purple: var(--brand-purple);
+  --color-purple-soft: var(--brand-purple-soft);
+  --color-lime: var(--brand-lime);
+  --color-signal: var(--brand-orange);
+  --color-wave: var(--brand-purple);
+  --color-success: var(--status-success);
+  --color-warning: var(--status-warning);
+  --color-danger: var(--status-danger);
+}
+
+/* Light Default: Warm off-white experimental studio paper */
+:root,
+:root[data-theme="light"] {
+  --bg-canvas: #f3eee4;
+  --bg-surface: #fbf8f2;
+  --bg-elevated: #e8e0d1;
+  --border-subtle: #d1c7b6;
+  --border-strong: #1c1a1e;
+  --text-primary: #121114;
+  --text-secondary: #48434e;
+  --text-muted: #5f5966;
+  --brand-orange: #ff561b;
+  --brand-orange-hover: #e0440e;
+  --brand-orange-soft: #fde7de;
+  --brand-orange-ink: #121114;
+  --brand-purple: #5a36e0;
+  --brand-purple-soft: #e9e2fc;
+  --brand-lime: #b7f34d;
+  --status-success: #16653c;
+  --status-warning: #8f5600;
+  --status-danger: #a61f16;
+  --shadow-overlay: 0 22px 54px -20px rgba(18, 17, 20, 0.28);
+  --paper-grain: 0.03;
+
+  color-scheme: light;
+}
+
+/* Dark Toggle: Night studio charcoal */
+:root[data-theme="dark"] {
+  --bg-canvas: #121114;
+  --bg-surface: #1b191f;
+  --bg-elevated: #26232c;
+  --border-subtle: #332f3a;
+  --border-strong: #eae4d8;
+  --text-primary: #f3eee4;
+  --text-secondary: #bdb7c4;
+  --text-muted: #9992a3;
+  --brand-orange: #ff6b35;
+  --brand-orange-hover: #ff8254;
+  --brand-orange-soft: #2f1b14;
+  --brand-orange-ink: #121114;
+  --brand-purple: #9b80ff;
+  --brand-purple-soft: #231c3d;
+  --brand-lime: #b7f34d;
+  --status-success: #5fd39f;
+  --status-warning: #e8b85a;
+  --status-danger: #f07d75;
+  --shadow-overlay: 0 24px 60px -20px rgba(0, 0, 0, 0.72);
+  --paper-grain: 0.032;
+
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+/* Tactile print paper texture — zero scroll cost */
+.paper-texture {
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  pointer-events: none;
+  opacity: var(--paper-grain);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+  background-size: 160px 160px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft editorial hard-offset shadow for tactile print cards */
+.print-shadow {
+  box-shadow: 5px 5px 0 var(--border-strong);
+}
+
+.print-shadow-sm {
+  box-shadow: 3px 3px 0 var(--border-strong);
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 60;
+  padding: 10px 14px;
+  border-radius: 4px;
+  background: var(--text-primary);
+  color: var(--bg-canvas);
+  font-size: 13px;
+  font-weight: 600;
+  transform: translateY(-160%);
+  transition: transform 150ms ease;
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-purple);
+  outline-offset: 2px;
+}
+
+section[id],
+div[id] {
+  scroll-margin-top: 78px;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-canvas);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border: 2px solid var(--bg-canvas);
+}
+
+input[type="range"].studio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].studio-range::-webkit-slider-runnable-track {
+  height: 2px;
+  background: var(--border-subtle);
+}
+
+input[type="range"].studio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 11px;
+  height: 11px;
+  margin-top: -4.5px;
+  border-radius: 999px;
+  background: var(--brand-orange);
+  border: 1.5px solid var(--border-strong);
+}
+
+input[type="range"].studio-range::-moz-range-track {
+  height: 2px;
+  background: var(--border-subtle);
+}
+
+input[type="range"].studio-range::-moz-range-thumb {
+  width: 11px;
+  height: 11px;
+  border-radius: 999px;
+  background: var(--brand-orange);
+  border: 1.5px solid var(--border-strong);
+}
