@@ -1,4 +1,4 @@
-# Smit Patel — Personal Portfolio (`FREQUENCY / 001`)
+# Smit Patel — Personal Portfolio 
 
 Personal developer portfolio for **Smit Patel**, Computer Science & Engineering student at DEPSTAR, CHARUSAT. Built with Next.js App Router, TypeScript, Tailwind CSS v4, Three.js, GSAP, and Framer Motion.
 
