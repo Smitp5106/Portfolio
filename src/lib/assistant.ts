@@ -168,9 +168,9 @@ export function answerPortfolioQuestion(input: string): AssistantReply {
     };
   }
 
-  if (q.includes("about") || q.includes("who") || q.includes("interest") || q.includes("hobby") || q.includes("garba") || q.includes("swim")) {
+  if (q.includes("about") || q.includes("who") || q.includes("interest") || q.includes("hobby")) {
     return {
-      answer: `${SITE_PROFILE.aboutLead} Beyond software and research, his personal interests include music, Garba and dancing, swimming, photography, and exploring emerging technologies.`,
+      answer: `${SITE_PROFILE.aboutLead} Beyond software and research, his personal interests include music, photography, and exploring emerging technologies.`,
       links: [{ label: "Read About page", href: "/about" }],
     };
   }

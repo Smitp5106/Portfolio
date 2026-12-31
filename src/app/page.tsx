@@ -419,8 +419,7 @@ export default async function HomePage() {
                 {[
                   { label: "AI / ML", cls: "bg-[#121114] text-[#F3EEE4] -rotate-2" },
                   { label: "MUSIC", cls: "bg-[#FF561B] text-[#121114] rotate-2" },
-                  { label: "GARBA & DANCE", cls: "bg-[#5A36E0] text-[#F3EEE4] -rotate-1" },
-                  { label: "SWIMMING", cls: "bg-[#B7F34D] text-[#121114] rotate-1" },
+                  { label: "PHOTOGRAPHY", cls: "bg-[#B7F34D] text-[#121114] rotate-1" },
                   { label: "CHARUSAT", cls: "bg-surface text-ink -rotate-1" },
                 ].map((tag) => (
                   <span

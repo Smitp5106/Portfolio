@@ -40,8 +40,6 @@ export const SITE_PROFILE = {
   personalInterests: [
     "Technology and emerging AI systems",
     "Music",
-    "Garba and dancing",
-    "Swimming",
     "Photography",
   ],
 } as const;
