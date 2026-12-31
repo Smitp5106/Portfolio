@@ -25,30 +25,25 @@ export default function SkillsPage() {
         {SKILL_GROUPS.map((group) => (
           <section
             key={group.category}
-            className="rounded-[8px] border border-line bg-surface p-6"
+            className="border border-line-strong bg-surface p-6"
           >
-            <h2 className="font-heading text-2xl tracking-tight text-ink">
+            <h2 className="font-heading text-xl font-semibold tracking-tight text-ink">
               {group.category}
             </h2>
             <p className="mt-1.5 text-[14px] leading-relaxed text-ink-secondary">
               {group.summary}
             </p>
 
-            <ul className="mt-5 divide-y divide-line border-t border-line">
+            <div className="mt-5 flex flex-wrap gap-2 border-t border-line pt-4">
               {group.items.map((item) => (
-                <li
+                <span
                   key={item.name}
-                  className="flex items-baseline justify-between gap-4 py-2.5 text-[14px]"
+                  className="border border-line-strong bg-canvas px-2.5 py-1 font-mono text-[12px] text-ink"
                 >
-                  <span className="font-medium text-ink">{item.name}</span>
-                  {item.context ? (
-                    <span className="text-right font-mono text-[12px] text-ink-muted">
-                      {item.context}
-                    </span>
-                  ) : null}
-                </li>
+                  {item.name}
+                </span>
               ))}
-            </ul>
+            </div>
           </section>
         ))}
       </div>

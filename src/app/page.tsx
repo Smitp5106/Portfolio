@@ -471,8 +471,8 @@ export default async function HomePage() {
                 </Link>
               </div>
               <div className="divide-y divide-line border-t border-b border-line-strong">
-                {SKILL_GROUPS.slice(0, 5).map((g) => (
-                  <div key={g.category} className="grid gap-1 py-4 sm:grid-cols-[150px_1fr] sm:gap-4">
+                {SKILL_GROUPS.map((g) => (
+                  <div key={g.category} className="grid gap-1 py-4 sm:grid-cols-[220px_1fr] sm:gap-4">
                     <h3 className="font-heading text-[14px] font-semibold text-ink">{g.category}</h3>
                     <p className="font-mono text-[12px] leading-relaxed text-ink-secondary">
                       {g.items.map((i) => i.name).join(" · ")}
