@@ -1,5 +1,5 @@
 ---
-name: Smit Patel - FREQUENCY / 001
+name: Smit Patel - Portfolio
 colors:
   bg-canvas: "#F3EEE4"
   bg-surface: "#FBF8F2"
@@ -28,7 +28,7 @@ rounded: { sharp: 0px, sm: 4px, md: 10px, pill: 9999px }
 spacing: { xs: 4px, sm: 8px, md: 16px, lg: 24px, xl: 32px, 2xl: 48px, 3xl: 72px, 4xl: 96px }
 ---
 
-# FREQUENCY / 001 — Smit Patel
+# Smit Patel — Personal Portfolio
 
 ## Overview
 An experimental editorial studio desk meets a music-inspired creative developer portfolio. Inspired by tactile physical print, color-coded archive folders, and contemporary sound objects — warm off-white paper canvas, bold charcoal ink, electric orange, deep purple, and occasional acid lime accents.

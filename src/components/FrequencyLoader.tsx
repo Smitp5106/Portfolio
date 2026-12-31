@@ -32,7 +32,7 @@ export function FrequencyLoader() {
           className="fixed inset-0 z-[70] flex flex-col justify-between bg-[#121114] p-6 text-[#F3EEE4] sm:p-10"
         >
           <div className="flex items-center justify-between font-mono text-[11px] tracking-widest uppercase">
-            <span>FREQUENCY / 001</span>
+            <span>PORTFOLIO</span>
             <span>SP®</span>
           </div>
 

@@ -46,14 +46,14 @@ const ibmPlexMono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: `${SITE_PROFILE.name}® | FREQUENCY / 001`,
+    default: `${SITE_PROFILE.name}® | AI/ML & Software Engineering`,
     template: `%s | ${SITE_PROFILE.name}®`,
   },
   description:
     "Experimental creative developer portfolio of Smit Patel. Computer Science student at DEPSTAR, CHARUSAT exploring AI, software engineering, and music.",
   openGraph: {
     type: "website",
-    title: `${SITE_PROFILE.name}® | FREQUENCY / 001`,
+    title: `${SITE_PROFILE.name}® | AI/ML & Software Engineering`,
     description: "I build things, explore ideas, and live through music.",
     siteName: SITE_PROFILE.name,
   },

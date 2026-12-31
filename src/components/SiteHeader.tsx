@@ -35,7 +35,7 @@ export function SiteHeader() {
             SP
           </span>
           <span className="hidden font-mono text-[11px] tracking-wider text-ink-muted uppercase sm:inline">
-            FREQ / 001
+            Smit Patel
           </span>
         </Link>
 

@@ -18,10 +18,7 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8">
         <div className="flex flex-col justify-between gap-10 md:flex-row md:items-end">
           <div>
-            <p className="font-mono text-[11px] tracking-widest text-[#B7F34D] uppercase">
-              FREQUENCY / 001
-            </p>
-            <p className="font-display mt-2 text-[clamp(2.4rem,6vw,4.5rem)] leading-[0.95] font-bold tracking-[-0.04em]">
+            <p className="font-display text-[clamp(2.4rem,6vw,4.5rem)] leading-[0.95] font-bold tracking-[-0.04em]">
               SMIT PATEL<span className="text-[#FF561B]">®</span>
             </p>
           </div>

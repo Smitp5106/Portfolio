@@ -32,9 +32,6 @@ export default async function HomePage() {
         {/* Top floating editorial labels */}
         <div className="relative z-10 flex w-full items-center justify-between px-5 pt-6 sm:px-10">
           <div className="flex flex-wrap items-center gap-2 font-mono text-[11px] uppercase">
-            <span className="-rotate-2 border border-line-strong bg-lime px-2.5 py-0.5 font-medium text-[#121114]">
-              FREQUENCY / 001
-            </span>
             <span className="border border-line-strong bg-surface/90 px-2.5 py-0.5 text-ink">
               CREATIVE MIND · TECHNICAL SOUL
             </span>
